@@ -1,5 +1,9 @@
 # WrapChinese
 
+[下载正式版 v1.0.4](https://github.com/iillya/WrapChinese/releases/tag/v1.0.4)
+
+安装前请保存工程。软件运行时，只要补丁文件可安全写入就能继续安装，重启软件后生效。仅在文件确实被占用且确认对应进程时，安装器才会询问是否强制关闭。工程关联失败时可用中文快捷方式启动。
+
 WrapChinese 是面向 Windows x64 版 **Faceform Wrap（Qt 5）** 的中文显示层补丁。
 它通过独立启动器在 Wrap 启动前加载汉化 DLL，不修改 `Wrap.exe`、Qt DLL、
 `.wrap` 工程或用户输入的数据。
@@ -30,7 +34,7 @@ Core/Gui/Widgets 的架构、ABI 大类和组件一致性。DLL 加载时继续�
 
 ## 安装与使用
 
-1. 保存工程并完全退出 Wrap。
+1. 保存工程，建议先退出 Wrap。
 2. 运行 `dist\WrapChineseInstaller.exe`，选择包含 `Wrap.exe` 的目录，默认是：
 
    ```text

@@ -95,7 +95,7 @@ using WrapImportHooks::replaceImports;
 constexpr wchar_t kHookPrefix[] = L"WrapChineseHook";
 constexpr wchar_t kGuiModule[] = L"Qt5Gui.dll";
 constexpr wchar_t kCoreModule[] = L"Qt5Core.dll";
-constexpr char kEngineVersion[] = "1.0.3";
+constexpr char kEngineVersion[] = "1.0.4";
 constexpr qint64 kMaximumDictionaryBytes = 32LL * 1024 * 1024;
 constexpr int kMaximumDictionaryFiles = 32;
 constexpr std::size_t kMaximumDictionaryEntries = 200000;
